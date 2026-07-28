@@ -1,0 +1,7 @@
+node_modules/
+dist/
+shop.db
+shop.db-*
+uploads/*
+!uploads/.gitkeep
+.env
